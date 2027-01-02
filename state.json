@@ -62,20 +62,12 @@
     "version": "2026-10-20.2",
     "excerptSha256": "7b2bcbf728f597f203066136a9809d580e83e69b42d96bcbfaef72735da25f53",
     "officialDocSha256": "2781b6711cca12d306ece09498be1ca1582bf22ac7071a4a34d8ba7ff0954c62",
-    "verifiedAt": "2027-01-01T21:50:27.353Z"
+    "verifiedAt": "2027-01-02T10:24:18.790Z"
   },
-  "lastAttemptAt": "2027-01-01T21:50:27.353Z",
+  "lastAttemptAt": "2027-01-02T10:24:18.790Z",
   "lastAttemptResult": "failed",
   "blockingReasons": [],
   "attempts": [
-    {
-      "at": "2026-12-04T22:45:11.407Z",
-      "result": "failed",
-      "detail": [
-        "no documented download URL for: cec-k26-stations, cec-k26-report104, cec-k26-concentrations, cec-k26-report137",
-        "rules: official document unchanged"
-      ]
-    },
     {
       "at": "2026-12-05T11:57:59.973Z",
       "result": "failed",
@@ -542,6 +534,14 @@
     },
     {
       "at": "2027-01-01T21:50:27.353Z",
+      "result": "failed",
+      "detail": [
+        "no documented download URL for: cec-k26-stations, cec-k26-report104, cec-k26-concentrations, cec-k26-report137",
+        "rules: official document unchanged"
+      ]
+    },
+    {
+      "at": "2027-01-02T10:24:18.790Z",
       "result": "failed",
       "detail": [
         "no documented download URL for: cec-k26-stations, cec-k26-report104, cec-k26-concentrations, cec-k26-report137",
